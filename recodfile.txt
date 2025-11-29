@@ -1,0 +1,29 @@
+"Hospital Patient and Doctor Records"
+
+package Collection;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
+
+public class HashSetUse {
+
+	public static void main(String[] args) {
+		HashSet<Integer> ss= new HashSet<>();
+		ss.add(10);
+		ss.add(20);
+		ss.addAll(ss);
+		//ss.remove(10);
+		
+		System.out.println(ss);
+		Iterator<Integer> sd =ss.iterator();
+List<Integer> sr = new ArrayList<>(ss);
+		
+		for(int o =ss.size()-1;o>=0;o--) {
+			System.out.println(sr.get(o));
+		}
+	}
+
+}
